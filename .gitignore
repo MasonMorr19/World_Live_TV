@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.srt
+*.vtt
+*.tsv
+*.wav
+*.mp3
+*.mp4
+*.log
+*.bin
+*.safetensors
+*.gguf
+.cache/

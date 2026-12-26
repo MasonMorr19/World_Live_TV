@@ -1,0 +1,181 @@
+[
+  {
+    "id": "trt-avaz",
+    "lang": "Turkish / Turkic",
+    "name": "TRT Avaz",
+    "native": "TRT AVAZ",
+    "kind": "Culture · live",
+    "desc": "Turkic-world cultural programming, interviews, documentaries and regional news.",
+    "url": "https://www.trtavaz.com.tr/",
+    "live": "https://www.trtavaz.com.tr/canli-izle/"
+  },
+  {
+    "id": "trt-turk",
+    "lang": "Turkish / Turkic",
+    "name": "TRT Türk",
+    "native": "TRT TÜRK",
+    "kind": "Culture · archive",
+    "desc": "Turkish language and culture for viewers abroad; interviews and television programmes.",
+    "url": "https://www.youtube.com/channel/UCLsoxdkbC8SS2BiVF23HB7w"
+  },
+  {
+    "id": "trt-belgesel",
+    "lang": "Turkish / Turkic",
+    "name": "TRT Belgesel",
+    "native": "TRT BELGESEL",
+    "kind": "Documentaries",
+    "desc": "Nature, history, science and everyday life documentaries in Turkish.",
+    "url": "https://www.trtbelgesel.com.tr/"
+  },
+  {
+    "id": "tabii",
+    "lang": "Turkish / Turkic",
+    "name": "tabii",
+    "native": "tabii",
+    "kind": "Live channels · programmes",
+    "desc": "Official TRT viewing platform. Sign-in, subscriptions and regional restrictions may apply.",
+    "url": "https://www.tabii.com/"
+  },
+  {
+    "id": "bst",
+    "lang": "Bashkort",
+    "name": "BST",
+    "native": "БСТ · Башҡорт телевидениеһы",
+    "kind": "Live TV · archive",
+    "desc": "Bashkort and Russian-language regional television, culture, features and news.",
+    "url": "https://bash.news/bst"
+  },
+  {
+    "id": "tamyr",
+    "lang": "Bashkort",
+    "name": "Tamyr",
+    "native": "Тамыр",
+    "kind": "Learning · family TV",
+    "desc": "Bashkort-language family programming, stories and educational shows; good for listening practice.",
+    "url": "https://bash.news/tamir"
+  },
+  {
+    "id": "tnv",
+    "lang": "Tatar",
+    "name": "TNV Planeta",
+    "native": "ТНВ-Планета",
+    "kind": "Live TV · schedule",
+    "desc": "International Tatar television with culture, talk shows and selected regional programming.",
+    "url": "https://tnv.ru/online/?ID=3610",
+    "schedule": "https://tnv.ru/tat/tv-program/planeta/"
+  },
+  {
+    "id": "shayan",
+    "lang": "Tatar",
+    "name": "Shayan TV",
+    "native": "ШАЯН ТВ",
+    "kind": "Learning · family TV",
+    "desc": "Tatar-language stories, educational shows and cartoons on the broadcaster’s Tatar site.",
+    "url": "https://tt.shayantv.ru/"
+  },
+  {
+    "kind": "Live TV",
+    "desc": "Philippine news, public affairs, family and lifestyle programmes.",
+    "url": "https://net25.com/live",
+    "id": "net25",
+    "lang": "Filipino / Tagalog",
+    "native": "NET25",
+    "schedule": "https://net25.com/schedule",
+    "name": "NET25"
+  },
+  {
+    "native": "PTV",
+    "name": "PTV News",
+    "lang": "Filipino / Tagalog",
+    "id": "ptv",
+    "desc": "Philippine news and public-service television. Official livestream; playback unverified.",
+    "kind": "News / public service",
+    "url": "https://ptvnews.ph/livestream/"
+  },
+  {
+    "live": "https://www.youtube.com/@gmanews/live",
+    "kind": "News / current affairs",
+    "desc": "Official news videos and live broadcasts where available.",
+    "url": "https://www.gmanetwork.com/news/",
+    "id": "gma-news",
+    "lang": "Filipino / Tagalog",
+    "native": "Dobol B TV / 24 Oras",
+    "name": "GMA Integrated News"
+  },
+  {
+    "live": "https://www.youtube.com/@gmanetwork/live",
+    "kind": "Entertainment / culture",
+    "desc": "Official Filipino entertainment stream. Region and device compatibility vary.",
+    "url": "https://www.gmanetwork.com/entertainment/kapusostream/",
+    "id": "kapuso",
+    "lang": "Filipino / Tagalog",
+    "native": "GMA Network",
+    "name": "GMA Kapuso Stream"
+  },
+  {
+    "native": "TV Patrol",
+    "name": "ABS-CBN TV Patrol",
+    "lang": "Filipino / Tagalog",
+    "id": "tv-patrol",
+    "desc": "Official Filipino news episode replay; availability varies.",
+    "kind": "News / replay",
+    "url": "https://www.youtube.com/watch?v=qgWgKdX5Wu0"
+  },
+  {
+    "schedule": "https://www.trthaber.com/yayin-akisi.html",
+    "native": "TRT Haber",
+    "url": "https://www.trthaber.com/canli-yayin-izle.html",
+    "name": "TRT Haber",
+    "lang": "Turkish / Turkic",
+    "kind": "Live news",
+    "desc": "Official public broadcaster news and current affairs.",
+    "id": "trt-haber"
+  },
+  {
+    "lang": "Turkish / Turkic",
+    "native": "Haberturk TV",
+    "name": "Haberturk",
+    "kind": "Live news",
+    "desc": "News, interviews and current affairs; official live page.",
+    "id": "haberturk",
+    "url": "https://www.haberturk.com/canliyayin/"
+  },
+  {
+    "native": "TRT 1",
+    "live": "https://www.trt1.com.tr/tv/canli-izle",
+    "url": "https://www.trt1.com.tr/diziler",
+    "name": "TRT 1",
+    "lang": "Turkish / Turkic",
+    "kind": "Drama / series",
+    "desc": "Official drama and series catalog. Availability and playback vary by title and region.",
+    "id": "trt1"
+  },
+  {
+    "lang": "Turkish / Turkic",
+    "native": "atv",
+    "name": "atv",
+    "kind": "Drama / series",
+    "desc": "Official Turkish series catalog, including current and classic dramas.",
+    "id": "atv",
+    "url": "https://www.atv.com.tr/diziler"
+  },
+  {
+    "lang": "Turkish / Turkic",
+    "native": "Kanal D",
+    "name": "Kanal D",
+    "kind": "Drama / live TV",
+    "desc": "Official live channel, entertainment and series. Region and device restrictions can apply.",
+    "id": "kanald",
+    "url": "https://www.kanald.com.tr/canli-yayin/"
+  },
+  {
+    "native": "Recep Ivedik 8",
+    "url": "https://www.hulu.com/movie/recep-ivedik-8-part-1-on-tab-1eafdaa2-d018-4e56-89ac-fdd5e9e6717c",
+    "name": "Recep Ivedik 8 Part 1: Veresiye",
+    "lang": "Turkish films",
+    "kind": "Comedy / subscription",
+    "desc": "Official US subscription movie listing; availability and account requirements vary.",
+    "id": "recep8",
+    "provider": "https://www.disneyplus.com/es-us/browse/entity-1eafdaa2-d018-4e56-89ac-fdd5e9e6717c"
+  }
+]
